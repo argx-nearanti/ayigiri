@@ -8,14 +8,14 @@ const video = $("#camera");
 const photo = $("#photo");
 const canvas = $("#overlay");
 const ctx = canvas.getContext("2d");
-let product = null, stream = null, landmarker = null, photoUrl = null, running = false, frameId = 0;
+let product = null, stream = null, landmarker = null, landmarkerMode = null, photoUrl = null, running = false, frameId = 0;
 
 const say = (message) => { statusEl.textContent = message; };
 const money = (n) => new Intl.NumberFormat(AYIGIRI_CONFIG.currencyLocale, {style:"currency",currency:AYIGIRI_CONFIG.currency}).format(n);
 const safe = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 async function loadLandmarker(mode) {
-  if (landmarker && landmarker.__mode === mode) return landmarker;
+  if (landmarker && landmarkerMode === mode) return landmarker;
   if (landmarker) { await landmarker.close(); landmarker = null; }
   say("Loading face tracking…");
   const vision = await FilesetResolver.forVisionTasks("https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm");
@@ -23,7 +23,7 @@ async function loadLandmarker(mode) {
     baseOptions: { modelAssetPath: "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task", delegate: "CPU" },
     runningMode: mode, numFaces: 1
   });
-  landmarker.__mode = mode;
+  landmarkerMode = mode;
   return landmarker;
 }
 
@@ -31,7 +31,6 @@ function getOverlayImage() {
   const src = product.tryOnImage || "";
   if (!src) return null;
   const img = new Image();
-  img.onload = () => { if (!running && !video.srcObject) drawPhotoPreview(); };
   img.src = src;
   return img;
 }
@@ -68,6 +67,7 @@ async function runPhoto(file) {
   ctx.drawImage(photo,0,0);
   $("#stage-placeholder").hidden = true;
   try {
+    if (jewelryImage && !jewelryImage.complete) await new Promise((resolve,reject)=>{jewelryImage.onload=resolve;jewelryImage.onerror=reject;});
     const detector = await loadLandmarker("IMAGE");
     const result = detector.detect(photo);
     if (result.faceLandmarks?.length) {
@@ -104,6 +104,7 @@ async function startCamera() {
     stopCamera(false);
     photo.hidden=true; video.hidden=false;
     $("#stage-placeholder").hidden=true;
+    if (!navigator.mediaDevices?.getUserMedia) throw new Error("Secure camera access is unavailable");
     await loadLandmarker("VIDEO");
     stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:"user"},audio:false});
     video.srcObject=stream; await video.play();
