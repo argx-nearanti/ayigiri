@@ -1,30 +1,41 @@
-# AYIGIRI
+# AYIGIRI Store
 
 **Divine by Her. Designed for You.**
 
-A clean restart for the AYIGIRI jewelry storefront.
+Responsive static storefront foundation with a product catalog, search/filter/sort, session cart, WhatsApp order-request flow, care/shipping/privacy pages and a catalog JSON editor.
 
-## Current status
-This repository currently contains a responsive, static brand landing page. It is a visual foundation, not a live e-commerce checkout.
+## Run locally
+Open `index.html` in a local static server (recommended) or deploy the repository root to a static host.
 
-## Brand palette
-- Burgundy: `#451B2B`
-- Antique gold: `#C6A46B`
-- Ivory: `#F5EFE5`
-- Charcoal: `#292323`
+## Configure WhatsApp ordering
+Edit `config.js` and set `whatsappNumber` to AYIGIRI's full international number using digits only (country code + number, no plus sign or spaces). Until configured, checkout intentionally does not open a WhatsApp order.
 
-## Project direction
-1. Build and maintain the product catalog.
-2. Add product detail pages, search, filters and cart.
-3. Integrate an eligible online payment provider using server-side payment creation and verification. Never collect or store raw card numbers or CVV in this app.
-4. Add customer-friendly policies, jewelry care and the NFC `/tap` landing experience.
-5. Complete security, privacy, accessibility and checkout testing before launch.
+## Manage products
+Edit `catalog/products.json` directly, or use `admin.html` to validate and download a revised JSON file. The editor is a local file helper, **not** an authenticated hosted admin dashboard. Commit the updated file to publish changes.
 
-## Local preview
-Open `index.html` in a browser.
+Product example:
+```json
+{
+  "id": "bangle-set-001",
+  "name": "Traditional thread bangles",
+  "category": "Bangles",
+  "price": 14.99,
+  "description": "A short product description.",
+  "image": "https://example.com/product-photo.jpg",
+  "active": true
+}
+```
+Supported categories: Bangles, Earrings, Necklaces, Gift Sets, Other. Use unique IDs and publicly accessible HTTPS image URLs.
 
-## Deployment
-The GitHub Actions workflow publishes the repository root to GitHub Pages when Pages is configured to use GitHub Actions. Private-repository Pages availability depends on the GitHub plan and repository settings.
+## Checkout status
+Orders are requests sent by the customer through WhatsApp. AYIGIRI confirms availability, shipping, final price and payment manually. There is no online payment processing in this version. Never request or send card numbers, CVV or passwords through WhatsApp.
 
-## Important
-No payment credentials, customer records, or production secrets belong in this repository. Use server-side environment secrets when a backend is introduced.
+## Before launch
+- Set and test AYIGIRI's WhatsApp number in `config.js`.
+- Replace sample/placeholder catalog data with real product photos, variants, prices and stock.
+- Review shipping, returns and privacy wording for actual business operations and sales regions.
+- Configure hosting and a custom domain.
+- Perform accessibility, mobile, browser and security checks.
+
+## Future work
+A secure server-backed admin, shared inventory/order database, authenticated staff access, order notifications and a payment-provider adapter can be added later. Do not treat this static version as a production system for sensitive customer records.
