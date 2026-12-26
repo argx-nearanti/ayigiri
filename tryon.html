@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#451b2b"><title>Virtual Try-On | AYIGIRI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="tryon.css">
+</head>
+<body>
+<div class="topline">AYIGIRI VIRTUAL TRY-ON · ONE ITEM AT A TIME</div>
+<header><a class="brand" href="index.html">AYIGIRI<span>DIVINE BY HER · DESIGNED FOR YOU</span></a><nav><a href="index.html#shop">Shop</a><a href="care.html">Jewelry care</a></nav><a class="cart-button" href="index.html#shop">Back to shop</a></header>
+<main class="tryon-page">
+  <a class="back-link" href="index.html#shop">← Back to collection</a>
+  <div class="tryon-intro"><p class="kicker">A LITTLE MAGIC, JUST FOR YOU</p><h1>Try it virtually.</h1><p>Preview one AYIGIRI earring at a time using your camera or a photo. Your image stays on this device; it is not uploaded to AYIGIRI.</p></div>
+  <section class="tryon-layout">
+    <div class="tryon-stage-wrap">
+      <div id="stage" class="tryon-stage">
+        <video id="camera" autoplay playsinline muted hidden></video>
+        <img id="photo" alt="Your photo for virtual try-on" hidden>
+        <canvas id="overlay" aria-label="Virtual earring preview"></canvas>
+        <div id="stage-placeholder" class="stage-placeholder"><span>✧</span><strong>Your preview appears here</strong><small>Allow camera access or choose a photo to begin.</small></div>
+      </div>
+      <p id="status" class="tryon-status" role="status">Choose camera or upload a photo to get started.</p>
+      <div class="tryon-actions">
+        <button id="start-camera" class="button gold" type="button">Use camera</button>
+        <label class="button outline" for="photo-input">Upload photo</label><input id="photo-input" type="file" accept="image/*" hidden>
+        <button id="stop-camera" class="button outline" type="button" disabled>Stop camera</button>
+      </div>
+      <p class="tryon-note">For the best preview, face the camera in good lighting with both ears visible. This is a styling preview, not a size or fit guarantee.</p>
+    </div>
+    <aside class="tryon-product">
+      <div class="tryon-product-image" id="product-image">✧</div>
+      <p class="kicker">YOUR SELECTED PIECE</p><h2 id="product-name">Loading earring…</h2><p id="product-description"></p><strong id="product-price"></strong>
+      <button id="change-item" class="button outline full" type="button">Choose another earring</button>
+      <a id="add-to-bag" class="button gold full" href="#">Add to bag</a>
+      <p class="fine">Only one item is previewed per session. To try another, return to the collection and select a different earring.</p>
+    </aside>
+  </section>
+  <p class="tryon-footnote">Camera and photo processing run locally in your browser. Please use a photo you have permission to use. Closing this page ends the preview.</p>
+</main>
+<footer><div><a class="brand light" href="index.html">AYIGIRI<span>DIVINE BY HER · DESIGNED FOR YOU</span></a><p>Jewelry for every story.</p></div><div class="footer-links"><a href="privacy.html">Privacy</a><a href="https://www.instagram.com/ayigiri.co/" target="_blank" rel="noopener">Instagram</a></div><small>© <span id="year"></span> AYIGIRI. All rights reserved.</small></footer>
+<script src="config.js"></script><script type="module" src="tryon.js"></script>
+</body></html>
