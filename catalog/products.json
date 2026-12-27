@@ -1,1 +1,86 @@
-{"version":1,"currency":"USD","products":[{"id":"test-001","name":"Temple Gold Bangle Stack","category":"Bangles","price":39,"description":"Temple-inspired gold-tone bangles with ruby and emerald accents.","image":"","tryOnImage":"","active":true},{"id":"test-002","name":"Red & Green Glass Bangles","category":"Bangles","price":19,"description":"Classic glass bangles in festive red and green, set of twelve.","image":"","tryOnImage":"","active":true},{"id":"test-003","name":"Pearl Bangle Set","category":"Bangles","price":29,"description":"Soft pearl bangles with gold-tone detailing for celebrations.","image":"","tryOnImage":"","active":true},{"id":"test-004","name":"Multicolour Festive Bangle Set","category":"Gift Sets","price":34,"description":"Bright festive bangles to pair with sarees and lehengas.","image":"","tryOnImage":"","active":true},{"id":"test-005","name":"Flower Pendant Necklace","category":"Necklaces","price":24,"description":"Anti-tarnish flower pendant necklace for everyday wear.","image":"","tryOnImage":"","active":true},{"id":"test-006","name":"Nallapusalu Necklace","category":"Necklaces","price":27,"description":"Black-bead nallapusalu necklace with a gold-tone pendant.","image":"","tryOnImage":"","active":true},{"id":"test-007","name":"Slim Gold Bracelet","category":"Other","price":22,"description":"Slim anti-tarnish gold-tone bracelet, easy to stack.","image":"","tryOnImage":"","active":true},{"id":"test-008","name":"Gold Bamboo Kada","category":"Bangles","price":31,"description":"Gold-tone bamboo kada with a polished festive finish.","image":"","tryOnImage":"","active":true}]}
+{
+  "version": 1,
+  "currency": "USD",
+  "products": [
+    {
+      "id": "test-001",
+      "name": "Temple Gold Bangle Stack",
+      "category": "Bangles",
+      "price": 39,
+      "description": "Temple-inspired gold-tone bangles with ruby and emerald accents.",
+      "image": "",
+      "tryOnImage": "",
+      "active": true
+    },
+    {
+      "id": "test-002",
+      "name": "Red & Green Glass Bangles",
+      "category": "Bangles",
+      "price": 19,
+      "description": "Classic glass bangles in festive red and green, set of twelve.",
+      "image": "",
+      "tryOnImage": "",
+      "active": true
+    },
+    {
+      "id": "test-003",
+      "name": "Pearl Bangle Set",
+      "category": "Bangles",
+      "price": 29,
+      "description": "Soft pearl bangles with gold-tone detailing for celebrations.",
+      "image": "",
+      "tryOnImage": "",
+      "active": true
+    },
+    {
+      "id": "test-004",
+      "name": "Oxidized Garba Set",
+      "category": "Gift Sets",
+      "price": 34,
+      "description": "Oxidized necklace and jhumka set with green and red accents, made for garba nights.",
+      "image": "catalog/images/oxidized-garba-set.jpg",
+      "tryOnImage": "",
+      "active": true
+    },
+    {
+      "id": "test-005",
+      "name": "Flower Necklace",
+      "category": "Necklaces",
+      "price": 24,
+      "description": "Anti-tarnish gold-tone necklace with delicate flower charms for everyday wear.",
+      "image": "catalog/images/flower-necklace.jpg",
+      "tryOnImage": "",
+      "active": true
+    },
+    {
+      "id": "test-006",
+      "name": "Nallapusalu Necklace",
+      "category": "Necklaces",
+      "price": 27,
+      "description": "Black-bead nallapusalu necklace with a solitaire-style pendant.",
+      "image": "catalog/images/nallapusalu.jpg",
+      "tryOnImage": "",
+      "active": true
+    },
+    {
+      "id": "test-007",
+      "name": "Square Stone Bracelets",
+      "category": "Other",
+      "price": 22,
+      "description": "Anti-tarnish slim bracelets with square stones in pink, clear and emerald green.",
+      "image": "catalog/images/square-stone-bracelets.jpg",
+      "tryOnImage": "",
+      "active": true
+    },
+    {
+      "id": "test-008",
+      "name": "Anti-Tarnish Kadas",
+      "category": "Bangles",
+      "price": 31,
+      "description": "Anti-tarnish daily-wear kadas, including bamboo styles in gold and black.",
+      "image": "catalog/images/anti-tarnish-kadas.jpg",
+      "tryOnImage": "",
+      "active": true
+    }
+  ]
+}
