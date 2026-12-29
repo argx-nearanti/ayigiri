@@ -2,85 +2,31 @@
   "version": 1,
   "currency": "USD",
   "products": [
-    {
-      "id": "test-001",
-      "name": "Temple Gold Bangle Stack",
-      "category": "Bangles",
-      "price": 39,
-      "description": "Temple-inspired gold-tone bangles with ruby and emerald accents.",
-      "image": "",
-      "tryOnImage": "",
-      "active": true
-    },
-    {
-      "id": "test-002",
-      "name": "Red & Green Glass Bangles",
-      "category": "Bangles",
-      "price": 19,
-      "description": "Classic glass bangles in festive red and green, set of twelve.",
-      "image": "",
-      "tryOnImage": "",
-      "active": true
-    },
-    {
-      "id": "test-003",
-      "name": "Pearl Bangle Set",
-      "category": "Bangles",
-      "price": 29,
-      "description": "Soft pearl bangles with gold-tone detailing for celebrations.",
-      "image": "",
-      "tryOnImage": "",
-      "active": true
-    },
-    {
-      "id": "test-004",
-      "name": "Oxidized Garba Set",
-      "category": "Gift Sets",
-      "price": 34,
-      "description": "Oxidized necklace and jhumka set with green and red accents, made for garba nights.",
-      "image": "catalog/images/oxidized-garba-set.jpg",
-      "tryOnImage": "",
-      "active": true
-    },
-    {
-      "id": "test-005",
-      "name": "Flower Necklace",
-      "category": "Necklaces",
-      "price": 24,
-      "description": "Anti-tarnish gold-tone necklace with delicate flower charms for everyday wear.",
-      "image": "catalog/images/flower-necklace.jpg",
-      "tryOnImage": "",
-      "active": true
-    },
-    {
-      "id": "test-006",
-      "name": "Nallapusalu Necklace",
-      "category": "Necklaces",
-      "price": 27,
-      "description": "Black-bead nallapusalu necklace with a solitaire-style pendant.",
-      "image": "catalog/images/nallapusalu.jpg",
-      "tryOnImage": "",
-      "active": true
-    },
-    {
-      "id": "test-007",
-      "name": "Square Stone Bracelets",
-      "category": "Other",
-      "price": 22,
-      "description": "Anti-tarnish slim bracelets with square stones in pink, clear and emerald green.",
-      "image": "catalog/images/square-stone-bracelets.jpg",
-      "tryOnImage": "",
-      "active": true
-    },
-    {
-      "id": "test-008",
-      "name": "Anti-Tarnish Kadas",
-      "category": "Bangles",
-      "price": 31,
-      "description": "Anti-tarnish daily-wear kadas, including bamboo styles in gold and black.",
-      "image": "catalog/images/anti-tarnish-kadas.jpg",
-      "tryOnImage": "",
-      "active": true
-    }
+    {"id":"test-001","name":"Temple Gold Bangle Stack","category":"Bangles","price":39,"description":"Temple-inspired gold-tone bangles with ruby and emerald accents.","image":"","tryOnImage":"","active":true},
+    {"id":"test-002","name":"Red & Green Glass Bangles","category":"Bangles","price":19,"description":"Classic glass bangles in festive red and green, set of twelve.","image":"","tryOnImage":"","active":true},
+    {"id":"test-003","name":"Pearl Bangle Set","category":"Bangles","price":29,"description":"Soft pearl bangles with gold-tone detailing for celebrations.","image":"","tryOnImage":"","active":true},
+    {"id":"test-004","name":"Oxidized Garba Set","category":"Gift Sets","price":34,"description":"Oxidized necklace and jhumka set with green and red accents, made for garba nights.","image":"catalog/images/test-004.jpg","tryOnImage":"","active":true},
+    {"id":"test-005","name":"Flower Necklace","category":"Necklaces","price":24,"description":"Anti-tarnish gold-tone necklace with delicate flower charms for everyday wear.","image":"catalog/images/test-005.jpg","tryOnImage":"","active":true},
+    {"id":"test-006","name":"Nallapusalu Necklace","category":"Necklaces","price":27,"description":"Black-bead nallapusalu necklace with a solitaire-style pendant.","image":"catalog/images/test-006.jpg","tryOnImage":"","active":true},
+    {"id":"test-007","name":"Square Stone Bracelets","category":"Other","price":22,"description":"Anti-tarnish slim bracelets with square stones in pink, clear and emerald green.","image":"catalog/images/test-007.jpg","tryOnImage":"","active":true},
+    {"id":"test-008","name":"Anti-Tarnish Kadas","category":"Bangles","price":31,"description":"Anti-tarnish daily-wear kadas, including bamboo styles in gold and black.","image":"catalog/images/test-008.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-001","name":"Emerald-Green Square Stone Bangle Pair","category":"Bangles","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Pair of gold-tone bangles, each set with a single row of square emerald-green colour stones. A clean festive pair that works with silk sarees and salwar sets.","image":"catalog/images/emerald-square-stone-bangle-pair.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-002","name":"Ruby-Red Square Stone Bangle Pair","category":"Bangles","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Pair of gold-tone bangles, each set with a single row of square ruby-red colour stones. Rich festive colour for weddings and celebrations.","image":"catalog/images/ruby-square-stone-bangle-pair.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-003","name":"Gold-Tone Beaded Stone Bangles","category":"Bangles","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Slim gold-tone bangles with a beaded, sparkling clear-stone look, worn as a delicate stack. Packaging code 112PR559 visible.","image":"catalog/images/gold-beaded-bangles.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-004","name":"Two-Tone Stone Bangles with Green Accents","category":"Bangles","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Two-tone gold and silver colour bangles densely set with small clear sparkling stones and occasional emerald-green accent stones. Sizes 2.4 and 2.6 seen on packaging (code 219PR1089).","image":"catalog/images/two-tone-stone-bangles-green-accents.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-005","name":"Emerald-Green Stone Hinged Kada","category":"Bangles","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Single gold-tone hinged kada with a row of emerald-green colour stones along the front. Easy open-and-wear festive kada.","image":"catalog/images/emerald-stone-hinged-kada.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-006","name":"Ruby-Red Stone Hinged Kada","category":"Bangles","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Single gold-tone hinged kada with a row of ruby-red colour stones along the front. Easy open-and-wear festive kada.","image":"catalog/images/ruby-stone-hinged-kada.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-007","name":"Wide Stone Bangles - Assorted Designs","category":"Bangles","price":0,"price_status":"hold - reshoot, assorted designs not yet separated","description":"Wide gold-tone bangles with white pearl-look, pink and green colour stone designs, shown side-on in packs. Designs vary - enquire for the piece you like.","image":"catalog/images/wide-stone-bangles-assorted.jpg","tryOnImage":"","active":false},
+    {"id":"ayigiri-008","name":"Gold-Tone Bangle with Green Accents","category":"Bangles","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Gold-tone bangle with textured stone-set detailing and emerald-green colour accent stones.","image":"catalog/images/gold-bangle-green-accents.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-009","name":"Gold-Tone Textured Single Bangle","category":"Bangles","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Single slim gold-tone bangle with textured, stone-set detailing all around.","image":"catalog/images/gold-textured-single-bangle.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-010","name":"White Pearl-Look Jhumka Earrings","category":"Earrings","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Gold-tone jhumka earrings with white pearl-look stones: teardrop stud top and domed jhumka drop with green accent drops at the base.","image":"catalog/images/pearl-look-jhumka-earrings.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-011","name":"Gold-Tone Faceted Bangle Pair","category":"Bangles","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Pair of slim gold-tone bangles with faceted, segmented detailing that catches the light.","image":"catalog/images/gold-faceted-bangle-pair.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-012","name":"White Pearl-Look Round Pendant with Green Drops","category":"Necklaces","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Round gold-tone pendant set with white pearl-look stones in a floral centre, finished with small green colour drops along the lower edge.","image":"catalog/images/pearl-look-pendant-green-drops.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-013","name":"White Pearl-Look Long Haram with Green Drops","category":"Necklaces","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Long gold-tone haram of clustered white pearl-look stone motifs with a large fan-shaped pendant finished with green bead-look drops.","image":"catalog/images/white-pearl-look-haram-green-drops.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-014","name":"Pink Stone Long Haram with Pendant","category":"Necklaces","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Long gold-tone haram of pink and white stone mango motifs with small green accents, ornate centrepiece and round pendant with gold-tone bead drops.","image":"catalog/images/pink-stone-haram-pendant.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-015","name":"Temple Gold-Tone Necklace Set with Green Drops","category":"Gift Sets","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Temple-style gold-tone necklace with central deity-motif pendant and pale green bead-look drops, with matching earrings.","image":"catalog/images/temple-necklace-set-green-drops.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-016","name":"Silver AD-Look Y Necklace Set","category":"Gift Sets","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Silver-tone AD-look Y-shaped necklace with sparkling clear stones and a drop pendant, with matching long drop earrings.","image":"catalog/images/silver-ad-look-y-necklace-set.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-017","name":"Silver AD-Look Choker Set","category":"Gift Sets","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Silver-tone AD-look choker necklace densely set with sparkling clear stones in a wide curved band, with matching drop earrings.","image":"catalog/images/silver-ad-look-choker-set.jpg","tryOnImage":"","active":true},
+    {"id":"ayigiri-018","name":"Temple Lakshmi Long Haram Set with Pink Stones","category":"Gift Sets","price":0,"price_status":"enquire - Enquire on WhatsApp, no price","description":"Long temple-style gold-tone haram edged with pink colour stones, large Lakshmi-motif pendant with green bead-look drops, with matching round stud earrings.","image":"catalog/images/temple-lakshmi-haram-set-pink-stones.jpg","tryOnImage":"","active":true}
   ]
 }
